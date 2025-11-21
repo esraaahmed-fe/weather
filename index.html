@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <link rel="stylesheet" href="./css/index.css">
+
+</head>
+<body>
+
+
+
+  <!-- navbar -->
+
+<section class="navbarr fixed-top  ">
+   <nav class="navbar navbar-expand-lg ">
+  <div class="container  d-flex justify-content-between flex-wrap ">
+
+        <a class="navbar-brand d-flex flex-wrap" href="#" >
+        <img src="./images-daniels/images-daniels1.png" alt="clouds">
+        <div class="logos">
+            <h1 class="fs-6">Weather</h1>
+            <p >tagline goes here</p>
+        </div>
+    </a>
+
+ 
+       <button id="navbarToggler" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+     
+        <span class="navbar-toggler-icon toggler-circle"><i class="fa-solid fa-list "></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item  p-3" id="navItem">
+          <a  class="nav-link active nav-link-active" aria-current="page" href="#">Home</a>
+         
+        </li>
+
+       
+        <li class="nav-item p-3"id="navIte">
+          <a   class="nav-link" href="#">News</a>
+         
+        </li>
+        <li class="nav-item p-3"id="navIte">
+          <a   class="nav-link" href="#">Live cameras</a>
+        
+        </li>
+        <li class="nav-item p-3"id="navIte">
+          <a   class="nav-link" href="#">Photos</a>
+       
+        </li>
+        <li class="nav-item p-3"id="navIte">
+          <a   class="nav-link" href="#">Contact</a>
+       
+        </li>
+    
+     
+      </ul>
+   
+    </div>
+ 
+  </div>
+</nav>
+</section>
+<!-- search input -->
+ <section class="f-section ">
+     <div class="container ">
+ <div class="search-wrapper  w-100 mx-auto  position-relative  ">
+<input type="search" name="search" id="search" class=" search-input   w-100 rounded-5 p-3  " placeholder="Find Your location...">
+<button id="findBtn"class=" find-btn position-absolute ps-5 pe-5 rounded-5">Find</button>
+<div id="weather" class="mt-4"></div>
+</div>
+</div>
+</section>
+<!-- boxes-->
+<section class=" home   ">
+    <div class="container ">
+        <div  id="rowData"  class="row g-0 ">
+          
+        </div>
+    </div>
+</section>
+<!-- footer -->
+<section class="footer">
+     <div class="container   ">
+        <div class="inpt-icons  d-flex justify-content-between p-3 ">
+     <div class="search-wrapper position-relative   w-100 mx-auto   ">
+<input type="search" name="search" id="search" class=" search-inputt  position-relative  w-100 rounded-5 p-3  " placeholder="Enter Your email to subscribe...">
+<button class=" subscribe-btn position-absolute ps-4 pe-4 rounded-5">Subscribe</button>
+
+</div>
+
+<div class="icons  d-flex justify-content-center">
+
+                    <div class="p-1 d-flex justify-content-center align-items-center fw-bold  rounded-circle icon-color m-1"><i class=" fa-brands fa-facebook-f"></i>
+                    </div>
+                    <div class="p-1 d-flex justify-content-center align-items-center fw-bold rounded-circle  icon-color m-1"><i class=" fa-brands fa-twitter"></i></div>
+                    <div class="p-1 d-flex justify-content-center align-items-center fw-bold  rounded-circle icon-color m-1"><i class=" fa-brands fa-google-plus-g"></i>
+                    </div>
+                    <div class="p-1 d-flex justify-content-center align-items-center fw-bold  rounded-circle icon-color m-1"><i class=" fa-brands fa-pinterest-p"></i></div>
+       
+      </div>      
+               
+</div>
+   <p class="Copyright text-center p-2">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+</div>
+
+</section>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+
+</body>
+</html>
